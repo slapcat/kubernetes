@@ -15,6 +15,10 @@ spec:
         name: skyhook
       interval: 5m
   values:
+    mcp:
+      enabled: false
+    usageReporting:
+      enabled: false
     service:
       type: LoadBalancer
       annotations:
