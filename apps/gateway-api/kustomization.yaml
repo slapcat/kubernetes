@@ -7,7 +7,6 @@ resources:
 - http-gateway.yaml
 - snippetPolicy.yaml
 - standard-install.yaml
-- tcp-gateway.yaml
 - svc.yaml
 #- nfg-proxy-config.yaml
 #- tcp-gateway.yaml
