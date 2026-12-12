@@ -3,6 +3,7 @@ resources:
   - certs.yaml
 
 patches:
-  - path: svc.yaml
+#  - path: svc-tcp.yaml
+  - path: svc-http.yaml
   - path: http-gateway.yaml
 #  - path: tcp-gateway.yaml
