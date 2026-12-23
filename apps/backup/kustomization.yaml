@@ -1,6 +1,7 @@
 namespace: backup
 
 resources:
+- snapscheduler/
 - authentik.yaml
 - clusterRoleBinding.yaml
 - clusterRole.yaml

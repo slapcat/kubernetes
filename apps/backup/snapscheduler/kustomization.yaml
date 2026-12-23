@@ -1,0 +1,5 @@
+namespace: backup
+
+resources:
+- repo.yaml
+- release.yaml
